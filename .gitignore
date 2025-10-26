@@ -1,0 +1,11 @@
+# Derleme çıktıları
+/build
+*.apk
+
+# Lokal ayar dosyaları
+local.properties
+
+# Android Studio / IDE ayarları
+.gradle
+.idea/
+*.iml

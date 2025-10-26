@@ -1,0 +1,32 @@
+// Bu dosyanın bir Android Uygulaması olduğunu belirtir
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    // Projenin Android 33 (Android 13) SDK'sını hedeflediğini belirtir
+    compileSdk 33
+
+    defaultConfig {
+        applicationId "com.emiro.asistankopru" // Saat uygulamasındakiyle aynı olmasa da olur
+        minSdk 26 // Minimum Android 8.0
+        targetSdk 33
+        versionCode 1
+        versionName "1.0"
+    }
+
+    // Java 1.8 sürümünü kullanacağımızı belirtir
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // Saat ile iletişim kurmamızı sağlayacak olan Huawei Wear Engine SDK'sı
+    implementation 'com.huawei.hms:wearable:6.2.0.301'
+
+    // Google Asistan'ı tetiklemek için standart Android kütüphaneleri
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0'
+}

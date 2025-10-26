@@ -1,0 +1,27 @@
+// Projeyi derlemek için gerekli araçların (Android Gradle Plugin)
+// nereden bulunacağını tanımlar
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // Android uygulaması derlemek için standart eklenti
+        classpath 'com.android.tools.build:gradle:7.4.2'
+    }
+}
+
+// Projenin tamamı (ve tüm modülleri) için geçerli ayarlar
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        // Huawei SDK'larını (Wear Engine) indirmek için bu adres ŞART
+        maven { url 'https://developer.huawei.com/repo/' }
+    }
+}
+
+// 'clean' görevi tanımı
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

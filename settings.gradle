@@ -1,0 +1,4 @@
+// Bu satır, projemizin 'app' adında bir modülü olduğunu belirtir
+include ':app'
+// Bu da projemizin kök adıdır
+rootProject.name = "AsistanKopru"
